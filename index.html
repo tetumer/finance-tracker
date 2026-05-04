@@ -69,8 +69,12 @@
                         }
                         function updateChart(type) {
                                 const filtered = entries.filter(e => e.type === type);
-                                const labels = filtered.map(e => e.sector);
-                                const values = filtered.map(e => Number(e.amount));
+                                const sectorMap = {};
+                                filtered.forEach(e => {
+                                  sectorMap[e.sector] = (sectorMap[e.sector] || 0) + Number(e.amount);
+                                });
+                                const labels = Object.keys(sectorMap);
+                                const values = Object.values(sectorMap);
                                 const colors = generateColors(type, labels.length);
                                 PieChart.data.labels = labels;
                                 PieChart.data.datasets[0].data = values;
