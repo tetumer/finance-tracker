@@ -8,22 +8,17 @@
   </head>
   <body>
     <div id="navbar"></div>
-    <div class="notification">
-      <span class="bell">🔔</span>
-      <span class="badge">4</span>
-    </div>
 
-    <!-- Stylish Add Goal button -->
     <button id="addGoalBtn" class="dbutton">🎯 Add Goal</button>
 
-    <!-- Popup form (hidden by default) -->
+
     <div id="goalFormPopup" class="popup" style="display:none;">
       <form id="goalForm">
         <h3>Add Goal</h3>
         <label for="amount">Amount:</label><br>
         <input type="number" id="amount" name="amount" required><br><br>
 
-        <!-- Keep both options, but only income goals will be shown here -->
+
         <input type="radio" id="income" name="type" value="income" checked>
         <label for="income">Income</label>
 
