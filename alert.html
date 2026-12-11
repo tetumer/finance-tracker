@@ -42,7 +42,7 @@
   const form = document.getElementById("alertForm");
   form.addEventListener("submit", function(event) {
     event.preventDefault();
-    const type = document.querySelector('input[name="type"]:checked');
+    const type = "expense";
     const amount = document.getElementById("amount").value.trim();
     const date = document.getElementById("date").value.trim();
 
