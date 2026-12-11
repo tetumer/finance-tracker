@@ -2,6 +2,8 @@
 
 A simple money tracker that runs in the browser. Log your income and expenses, see where the money goes, set income goals and expense alerts with deadlines, and get a short summary of how you're doing.
 
+![Entry page](screenshot.png)
+
 ## Features
 
 - **Home:** a pie chart of your income or expenses grouped by sector, with a toggle between the two, and a button to delete all saved data.
